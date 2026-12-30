@@ -7,11 +7,12 @@ import tempfile
 from pathlib import Path
 
 USUARIO = "joaosgobero"   # ajuste se o seu slug do Kaggle for outro
+# O Kaggle exige que o titulo resolva para o mesmo slug do id, senao cria outro notebook.
 TITULOS = {
-    "01_limpeza": "AVC 01. Limpeza do International Stroke Trial",
-    "02_replicacao_whiteley_2013": "AVC 02. Replicando Whiteley et al. (Lancet Neurol 2013)",
-    "03_dose_e_risco": "AVC 03. O dano da heparina cresce com o risco, mas so na dose media",
-    "04_modulo_imagem_isles": "AVC 04. Local da obstrucao em 3D: um resultado negativo",
+    "01_limpeza": "AVC 01 Limpeza do International Stroke Trial",
+    "02_replicacao_whiteley_2013": "AVC 02 Replicando Whiteley 2013",
+    "03_dose_e_risco": "AVC 03 Dose de heparina e risco do paciente",
+    "04_modulo_imagem_isles": "AVC 04 Local da obstrucao em 3D",
 }
 NOTEBOOKS = ["01_limpeza", "02_replicacao_whiteley_2013", "03_dose_e_risco", "04_modulo_imagem_isles"]
 # O servidor de Edimburgo recusa download automatizado, entao os notebooks do IST leem
@@ -25,7 +26,7 @@ def subir(nome):
     with tempfile.TemporaryDirectory() as tmp:
         destino = Path(tmp)
         (destino / f"{nome}.ipynb").write_text(origem.read_text(encoding="utf-8"), encoding="utf-8")
-        meta = {"id": f"{USUARIO}/{nome.replace('_', '-')}", "title": TITULOS[nome],
+        meta = {"id": f"{USUARIO}/" + TITULOS[nome].lower().replace(" ", "-"), "title": TITULOS[nome],
                 "code_file": f"{nome}.ipynb", "language": "python", "kernel_type": "notebook",
                 "is_private": False, "enable_gpu": False, "enable_internet": True,
                 "dataset_sources": [] if nome.startswith("04") else [DATASET_IST], "competition_sources": [], "kernel_sources": []}

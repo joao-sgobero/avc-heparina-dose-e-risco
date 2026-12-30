@@ -275,10 +275,10 @@ navegador, em CPU, sem placa de vídeo:
 
 | Notebook | Kaggle |
 |---|---|
-| 01. Limpeza | [joaosgobero/01-limpeza](https://www.kaggle.com/code/joaosgobero/01-limpeza) |
-| 02. Replicação de Whiteley 2013 | [joaosgobero/02-replicacao-whiteley-2013](https://www.kaggle.com/code/joaosgobero/02-replicacao-whiteley-2013) |
-| 03. Dose e risco | [joaosgobero/03-dose-e-risco](https://www.kaggle.com/code/joaosgobero/03-dose-e-risco) |
-| 04. Módulo de imagem | [joaosgobero/04-modulo-imagem-isles](https://www.kaggle.com/code/joaosgobero/04-modulo-imagem-isles) |
+| 01. Limpeza | [Limpeza do International Stroke Trial](https://www.kaggle.com/code/joaosgobero/avc-01-limpeza-do-international-stroke-trial) |
+| 02. Replicação de Whiteley 2013 | [Replicando Whiteley 2013](https://www.kaggle.com/code/joaosgobero/avc-02-replicando-whiteley-2013) |
+| 03. Dose e risco | [Dose de heparina e risco do paciente](https://www.kaggle.com/code/joaosgobero/avc-03-dose-de-heparina-e-risco-do-paciente) |
+| 04. Módulo de imagem | [Local da obstrução em 3D](https://www.kaggle.com/code/joaosgobero/avc-04-local-da-obstrucao-em-3d) |
 
 O servidor da Universidade de Edimburgo recusa downloads automatizados vindos de datacenter, o
 que impede os notebooks de buscarem o arquivo direto da fonte. Por isso os três primeiros leem de
