@@ -1,0 +1,61 @@
+comparacao,desfecho,quartil,dif_por_mil,ic_inf,ic_sup
+media vs nenhuma,hemorragia grave (cerebral ou fora),1,11.3,4.3,20.9
+media vs nenhuma,hemorragia grave (cerebral ou fora),2,30.8,22.0,42.5
+media vs nenhuma,hemorragia grave (cerebral ou fora),3,32.6,20.3,46.0
+media vs nenhuma,hemorragia grave (cerebral ou fora),4,39.6,25.8,54.0
+media vs nenhuma,hemorragia grave (cerebral ou fora),Q4-Q1,28.2,13.8,43.6
+media vs nenhuma,hemorragia cerebral,1,3.1,0.0,6.9
+media vs nenhuma,hemorragia cerebral,2,9.4,4.2,15.8
+media vs nenhuma,hemorragia cerebral,3,14.4,6.2,22.7
+media vs nenhuma,hemorragia cerebral,4,22.6,12.3,34.0
+media vs nenhuma,hemorragia cerebral,Q4-Q1,19.5,9.0,30.5
+media vs nenhuma,AVC isquemico novo,1,-6.3,-15.4,4.2
+media vs nenhuma,AVC isquemico novo,2,-1.9,-11.6,7.6
+media vs nenhuma,AVC isquemico novo,3,1.6,-8.5,11.6
+media vs nenhuma,AVC isquemico novo,4,-3.9,-12.7,5.0
+media vs nenhuma,AVC isquemico novo,Q4-Q1,2.4,-10.9,15.8
+media vs nenhuma,morte ou dependencia,1,-18.8,-48.9,9.4
+media vs nenhuma,morte ou dependencia,2,-6.6,-37.3,26.2
+media vs nenhuma,morte ou dependencia,3,13.1,-20.1,42.4
+media vs nenhuma,morte ou dependencia,4,-0.9,-21.8,20.4
+media vs nenhuma,morte ou dependencia,Q4-Q1,17.9,-18.7,57.1
+baixa vs nenhuma,hemorragia grave (cerebral ou fora),1,1.8,-2.1,7.2
+baixa vs nenhuma,hemorragia grave (cerebral ou fora),2,6.4,0.8,13.6
+baixa vs nenhuma,hemorragia grave (cerebral ou fora),3,4.6,-3.5,11.3
+baixa vs nenhuma,hemorragia grave (cerebral ou fora),4,4.5,-4.3,14.4
+baixa vs nenhuma,hemorragia grave (cerebral ou fora),Q4-Q1,2.7,-6.9,13.3
+baixa vs nenhuma,hemorragia cerebral,1,1.3,-1.6,4.9
+baixa vs nenhuma,hemorragia cerebral,2,1.3,-2.5,5.2
+baixa vs nenhuma,hemorragia cerebral,3,5.1,-1.0,10.4
+baixa vs nenhuma,hemorragia cerebral,4,-0.1,-5.7,5.9
+baixa vs nenhuma,hemorragia cerebral,Q4-Q1,-1.4,-8.0,5.2
+baixa vs nenhuma,AVC isquemico novo,1,-15.9,-24.0,-6.9
+baixa vs nenhuma,AVC isquemico novo,2,-13.8,-22.2,-5.2
+baixa vs nenhuma,AVC isquemico novo,3,-0.1,-9.4,9.3
+baixa vs nenhuma,AVC isquemico novo,4,-4.5,-14.1,5.1
+baixa vs nenhuma,AVC isquemico novo,Q4-Q1,11.4,-1.1,23.3
+baixa vs nenhuma,morte ou dependencia,1,-18.8,-50.9,15.7
+baixa vs nenhuma,morte ou dependencia,2,-23.8,-63.7,15.4
+baixa vs nenhuma,morte ou dependencia,3,9.3,-21.1,37.9
+baixa vs nenhuma,morte ou dependencia,4,25.3,5.5,44.2
+baixa vs nenhuma,morte ou dependencia,Q4-Q1,44.1,1.4,81.0
+media vs baixa,hemorragia grave (cerebral ou fora),1,9.5,2.1,18.2
+media vs baixa,hemorragia grave (cerebral ou fora),2,24.4,13.4,35.4
+media vs baixa,hemorragia grave (cerebral ou fora),3,28.0,16.1,41.4
+media vs baixa,hemorragia grave (cerebral ou fora),4,35.1,21.5,49.5
+media vs baixa,hemorragia grave (cerebral ou fora),Q4-Q1,25.6,9.9,41.0
+media vs baixa,hemorragia cerebral,1,1.7,-2.8,6.8
+media vs baixa,hemorragia cerebral,2,8.1,1.1,15.2
+media vs baixa,hemorragia cerebral,3,9.3,0.4,18.9
+media vs baixa,hemorragia cerebral,4,22.7,12.3,32.7
+media vs baixa,hemorragia cerebral,Q4-Q1,20.9,10.6,31.2
+media vs baixa,AVC isquemico novo,1,9.6,0.4,19.0
+media vs baixa,AVC isquemico novo,2,12.0,1.4,21.8
+media vs baixa,AVC isquemico novo,3,1.7,-8.0,13.1
+media vs baixa,AVC isquemico novo,4,0.5,-10.0,11.6
+media vs baixa,AVC isquemico novo,Q4-Q1,-9.1,-24.4,4.6
+media vs baixa,morte ou dependencia,1,0.1,-37.9,35.3
+media vs baixa,morte ou dependencia,2,17.1,-23.8,57.2
+media vs baixa,morte ou dependencia,3,3.8,-30.3,39.5
+media vs baixa,morte ou dependencia,4,-26.2,-51.3,-2.6
+media vs baixa,morte ou dependencia,Q4-Q1,-26.3,-69.0,18.0

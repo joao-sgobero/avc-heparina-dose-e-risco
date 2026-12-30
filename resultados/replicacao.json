@@ -1,0 +1,106 @@
+{
+  "n": 18836,
+  "modelo_trombotico": {
+    "OR": {
+      "idade": 0.999,
+      "fibrilacao_atrial": 0.879,
+      "infarto_visivel_tc": 1.303,
+      "gravidade": 1.05
+    },
+    "auc_aparente": 0.566,
+    "auc_fora_da_amostra": 0.546,
+    "eventos": 537,
+    "taxa": 0.0285
+  },
+  "modelo_hemorragico": {
+    "OR": {
+      "idade": 1.009,
+      "fibrilacao_atrial": 1.052,
+      "gravidade": 1.112
+    },
+    "auc_aparente": 0.624,
+    "auc_fora_da_amostra": 0.618,
+    "eventos": 285,
+    "taxa": 0.0151
+  },
+  "referencia_2013": {
+    "auc_trombotico_desenvolvimento": 0.6,
+    "auc_hemorragico_desenvolvimento": 0.61,
+    "n_ist_2013": 18836,
+    "trombotico_2013": 1141,
+    "obs": "composito 2013 inclui IAM; o CSV publico do IST nao traz MI14",
+    "hemorragico_2013": 285
+  },
+  "calibracao_trombotico": {
+    "tabela": {
+      "0": {
+        "n": 3768,
+        "observado": 2.36,
+        "previsto": 2.18
+      },
+      "1": {
+        "n": 3768,
+        "observado": 2.39,
+        "previsto": 2.43
+      },
+      "2": {
+        "n": 3766,
+        "observado": 3.11,
+        "previsto": 2.68
+      },
+      "3": {
+        "n": 3769,
+        "observado": 2.79,
+        "previsto": 3.12
+      },
+      "4": {
+        "n": 3765,
+        "observado": 3.61,
+        "previsto": 3.87
+      }
+    },
+    "p_hosmer_lemeshow": 0.156
+  },
+  "calibracao_hemorragico": {
+    "tabela": {
+      "0": {
+        "n": 3781,
+        "observado": 0.53,
+        "previsto": 0.95
+      },
+      "1": {
+        "n": 3758,
+        "observado": 1.06,
+        "previsto": 1.13
+      },
+      "2": {
+        "n": 3770,
+        "observado": 1.83,
+        "previsto": 1.29
+      },
+      "3": {
+        "n": 3761,
+        "observado": 1.86,
+        "previsto": 1.66
+      },
+      "4": {
+        "n": 3766,
+        "observado": 2.28,
+        "previsto": 2.53
+      }
+    },
+    "p_hosmer_lemeshow": 0.001
+  },
+  "interacao_heparina": {
+    "p": 0.0602,
+    "OR_interacao": 0.929
+  },
+  "interacao_dose_media_x_risco_hemorragico": {
+    "p": 0.3997,
+    "OR_interacao": 0.909
+  },
+  "interacao_dose_baixa_x_risco_hemorragico": {
+    "p": 0.3202,
+    "OR_interacao": 0.858
+  }
+}

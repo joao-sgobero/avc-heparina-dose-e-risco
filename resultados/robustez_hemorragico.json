@@ -1,0 +1,44 @@
+{
+  "auc_5_divisoes": [
+    0.724,
+    0.724,
+    0.715,
+    0.731,
+    0.735
+  ],
+  "ic95_divisao_0": [
+    0.685,
+    0.76
+  ],
+  "log_loss_modelo_vs_media": [
+    0.04497,
+    0.04796
+  ],
+  "auc_sem_tratamento": 0.673,
+  "auc_sem_tratamento_entre_heparina=0": [
+    0.708,
+    41
+  ],
+  "auc_sem_tratamento_entre_heparina=1": [
+    0.661,
+    120
+  ],
+  "auc_so_com_tomografia_previa": [
+    0.756,
+    109
+  ],
+  "auc_por_pais_excluido": {
+    "UK": [
+      0.689,
+      44
+    ],
+    "ITAL": [
+      0.746,
+      42
+    ],
+    "SWIT": [
+      0.756,
+      13
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "n": 129,
+  "eventos": 44,
+  "brier_baseline": 0.22474610900787212,
+  "clinico": {
+    "auc": 0.697,
+    "ic95": [
+      0.6,
+      0.789
+    ],
+    "brier": 0.199
+  },
+  "imagem": {
+    "auc": 0.495,
+    "ic95": [
+      0.397,
+      0.596
+    ],
+    "brier": 0.236
+  },
+  "clinico+imagem": {
+    "auc": 0.69,
+    "ic95": [
+      0.594,
+      0.782
+    ],
+    "brier": 0.204
+  },
+  "clinico+lesao_tardia": {
+    "auc": 0.767,
+    "ic95": [
+      0.682,
+      0.846
+    ],
+    "brier": 0.176
+  },
+  "ganho_auc_clinico+imagem": {
+    "valor": -0.007,
+    "ic95": [
+      -0.054,
+      0.04
+    ]
+  },
+  "ganho_auc_clinico+lesao_tardia": {
+    "valor": 0.07,
+    "ic95": [
+      -0.003,
+      0.143
+    ]
+  }
+}

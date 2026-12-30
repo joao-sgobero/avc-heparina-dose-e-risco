@@ -1,0 +1,75 @@
+{
+  "reincidencia_14d": {
+    "n_dev": 13477,
+    "n_teste": 5958,
+    "eventos_teste": 196,
+    "taxa": 0.03289694528365223,
+    "cv": {
+      "logistica": {
+        "auc": 0.5742911931483965,
+        "log_loss": 0.14737918953115123
+      },
+      "boosting": {
+        "auc": 0.5771950744016108,
+        "log_loss": 0.14682624925009571
+      }
+    },
+    "escolhido": "boosting",
+    "auc": 0.5452755208296439,
+    "auc_ic95": [
+      0.501,
+      0.587
+    ],
+    "auprc": 0.037778630303960815,
+    "brier": 0.031861269357276574,
+    "brier_baseline": 0.03181576179244123,
+    "log_loss": 0.144989564831949,
+    "log_loss_baseline": 0.14468813552358425,
+    "risco_previsto_medio": 0.0339907900065255,
+    "taxa_nos_10pct_maior_risco": 0.03523489932885906,
+    "eventos_capturados_top10pct": 0.10714285714285714,
+    "auc_por_pais_excluido": {
+      "UK": 0.5247507366606132,
+      "ITAL": 0.5614276139410188,
+      "SWIT": 0.5636856708285279,
+      "POLA": 0.6523384925975774
+    }
+  },
+  "morte_ou_dependencia_6m": {
+    "n_dev": 13430,
+    "n_teste": 5855,
+    "eventos_teste": 3787,
+    "taxa": 0.646797608881298,
+    "cv": {
+      "logistica": {
+        "auc": 0.7998740422566819,
+        "log_loss": 0.5225316118637083
+      },
+      "boosting": {
+        "auc": 0.7991439522853847,
+        "log_loss": 0.5240643463120286
+      }
+    },
+    "escolhido": "logistica",
+    "auc": 0.7891408253523329,
+    "auc_ic95": [
+      0.774,
+      0.805
+    ],
+    "auprc": 0.8707685877588603,
+    "brier": 0.17573202856596679,
+    "brier_baseline": 0.2291238003286817,
+    "log_loss": 0.5232428805094602,
+    "log_loss_baseline": 0.6508503434664308,
+    "risco_previsto_medio": 0.6301778816036486,
+    "taxa_nos_10pct_maior_risco": 0.9539249146757679,
+    "eventos_capturados_top10pct": 0.14761024557697386,
+    "auc_escore_original": 0.7789673800066296,
+    "auc_por_pais_excluido": {
+      "UK": 0.7854291972163538,
+      "ITAL": 0.7948555556247721,
+      "SWIT": 0.8026038587263077,
+      "POLA": 0.7640353598014888
+    }
+  }
+}

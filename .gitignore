@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+dados/brutos/
+dados/isles_compacto/
+dados/ist_limpo.csv
+
+# Derivados por paciente do ISLES'24 (CC BY-NC-SA): os notebooks regeram, nao redistribuimos
+resultados/medidas_imagem.csv
+resultados/obstrucao_3d.html
+resultados/todas_obstrucoes_3d.html
+
+# Rascunhos de artigo e post: material de divulgacao, nao faz parte do projeto
+divulgacao/

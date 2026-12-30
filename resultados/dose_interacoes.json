@@ -1,0 +1,50 @@
+{
+  "risco_hemorragico_previsto_por_quartil_pct": [
+    0.97,
+    1.19,
+    1.48,
+    2.41
+  ],
+  "media vs nenhuma": {
+    "hemorragico": {
+      "p_escala_relativa": 0.4,
+      "OR_interacao": 0.909
+    },
+    "hemorragia_cerebral": {
+      "p_escala_relativa": 1.0,
+      "OR_interacao": 0.979
+    },
+    "morte_dependencia": {
+      "p_escala_relativa": 0.344,
+      "OR_interacao": 1.054
+    }
+  },
+  "baixa vs nenhuma": {
+    "hemorragico": {
+      "p_escala_relativa": 0.32,
+      "OR_interacao": 0.858
+    },
+    "hemorragia_cerebral": {
+      "p_escala_relativa": 0.186,
+      "OR_interacao": 0.724
+    },
+    "morte_dependencia": {
+      "p_escala_relativa": 0.004,
+      "OR_interacao": 1.173
+    }
+  },
+  "media vs baixa": {
+    "hemorragico": {
+      "p_escala_relativa": 0.672,
+      "OR_interacao": 1.072
+    },
+    "hemorragia_cerebral": {
+      "p_escala_relativa": 0.105,
+      "OR_interacao": 1.457
+    },
+    "morte_dependencia": {
+      "p_escala_relativa": 0.224,
+      "OR_interacao": 0.919
+    }
+  }
+}
