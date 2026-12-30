@@ -270,6 +270,22 @@ Com 149 pacientes, um efeito pequeno pode ter passado despercebido. Ainda assim,
 
 Os dois conjuntos são baixados pelos próprios notebooks, nada precisa ser obtido à mão.
 
+**Rodar sem instalar nada.** Os quatro notebooks estão publicados no Kaggle e executam no
+navegador, em CPU, sem placa de vídeo:
+
+| Notebook | Kaggle |
+|---|---|
+| 01. Limpeza | [joaosgobero/01-limpeza](https://www.kaggle.com/code/joaosgobero/01-limpeza) |
+| 02. Replicação de Whiteley 2013 | [joaosgobero/02-replicacao-whiteley-2013](https://www.kaggle.com/code/joaosgobero/02-replicacao-whiteley-2013) |
+| 03. Dose e risco | [joaosgobero/03-dose-e-risco](https://www.kaggle.com/code/joaosgobero/03-dose-e-risco) |
+| 04. Módulo de imagem | [joaosgobero/04-modulo-imagem-isles](https://www.kaggle.com/code/joaosgobero/04-modulo-imagem-isles) |
+
+O servidor da Universidade de Edimburgo recusa downloads automatizados vindos de datacenter, o
+que impede os notebooks de buscarem o arquivo direto da fonte. Por isso os três primeiros leem de
+um [espelho no Kaggle](https://www.kaggle.com/datasets/joaosgobero/international-stroke-trial-ist),
+publicado sob a mesma licença ODC-By e com a atribuição exigida. Quando o espelho não está
+anexado, o código volta a tentar a fonte oficial.
+
 ```bash
 python -m venv .venv
 ```

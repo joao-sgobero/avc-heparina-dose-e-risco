@@ -1,4 +1,4 @@
-"""Sobe os notebooks para o Kaggle como PRIVADOS. Exige ~/.kaggle/kaggle.json (nunca passa pelo chat).
+"""Sobe os notebooks para o Kaggle. Exige ~/.kaggle/kaggle.json (nunca passa pelo chat).
 Uso:  python src/subir_kaggle.py [nome-do-notebook ...]"""
 import json
 import subprocess
@@ -7,10 +7,17 @@ import tempfile
 from pathlib import Path
 
 USUARIO = "joaosgobero"   # ajuste se o seu slug do Kaggle for outro
+TITULOS = {
+    "01_limpeza": "AVC 01. Limpeza do International Stroke Trial",
+    "02_replicacao_whiteley_2013": "AVC 02. Replicando Whiteley et al. (Lancet Neurol 2013)",
+    "03_dose_e_risco": "AVC 03. O dano da heparina cresce com o risco, mas so na dose media",
+    "04_modulo_imagem_isles": "AVC 04. Local da obstrucao em 3D: um resultado negativo",
+}
 NOTEBOOKS = ["01_limpeza", "02_replicacao_whiteley_2013", "03_dose_e_risco", "04_modulo_imagem_isles"]
 # O servidor de Edimburgo recusa download automatizado, entao os notebooks do IST leem
-# de uma copia privada. O codigo deles cai no download quando o dataset nao esta anexado.
-DATASET_IST = f"{USUARIO}/ist-corrected-privado"
+# de um espelho publico (ODC-By, com atribuicao). O codigo cai no download quando
+# o dataset nao esta anexado.
+DATASET_IST = f"{USUARIO}/international-stroke-trial-ist"
 
 
 def subir(nome):
@@ -18,9 +25,9 @@ def subir(nome):
     with tempfile.TemporaryDirectory() as tmp:
         destino = Path(tmp)
         (destino / f"{nome}.ipynb").write_text(origem.read_text(encoding="utf-8"), encoding="utf-8")
-        meta = {"id": f"{USUARIO}/{nome.replace('_', '-')}", "title": nome.replace("_", " "),
+        meta = {"id": f"{USUARIO}/{nome.replace('_', '-')}", "title": TITULOS[nome],
                 "code_file": f"{nome}.ipynb", "language": "python", "kernel_type": "notebook",
-                "is_private": True, "enable_gpu": False, "enable_internet": True,
+                "is_private": False, "enable_gpu": False, "enable_internet": True,
                 "dataset_sources": [] if nome.startswith("04") else [DATASET_IST], "competition_sources": [], "kernel_sources": []}
         (destino / "kernel-metadata.json").write_text(json.dumps(meta, indent=2), encoding="utf-8")
         r = subprocess.run([sys.executable, "-m", "kaggle", "kernels", "push", "-p", str(destino)],
